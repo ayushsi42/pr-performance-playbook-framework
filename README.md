@@ -1,4 +1,4 @@
-# Performance Playbook Mining Framework
+# PR-to-Playbook Framework for Performance Engineering
 
 A framework for mining real, merged code changes into evidence-grounded
 software performance playbooks. The current dataset focuses on Core Web Vitals
