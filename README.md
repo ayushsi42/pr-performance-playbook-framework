@@ -1,7 +1,8 @@
-# cwv-playbook-miner
+# Performance Playbook Mining Framework
 
-A pipeline that mines real, merged GitHub PRs for measured Core Web Vitals
-(CWV) techniques and turns them into evidence-grounded playbook candidates
+A framework for mining real, merged code changes into evidence-grounded
+software performance playbooks. The current dataset focuses on Core Web Vitals
+(CWV) techniques and turns them into playbook candidates
 — each one traceable back to the specific PRs that support it, and each
 decision along the way grounded in real PR text, never a short phrase or a
 bare similarity threshold.
